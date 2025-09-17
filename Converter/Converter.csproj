@@ -49,16 +49,17 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
+    <None Include="files\brojevi.bin" />
     <None Include="files\nesto.bin" />
-  </ItemGroup>
-  <ItemGroup>
-    <Folder Include="bin\Debug\files\" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="files\novitest.txt" />
     <Content Include="files\test.txt">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="bin\Debug\files\" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
